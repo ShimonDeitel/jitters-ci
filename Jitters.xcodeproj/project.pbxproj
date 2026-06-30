@@ -1,0 +1,604 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		040BFB49A270E93ADB11206B /* JittersLogicTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0F5E116121410BF21D6291D /* JittersLogicTests.swift */; };
+		0679B2CCE5EF5B971EBDC1C3 /* JittersApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9CBBDE7314745A88F736D710 /* JittersApp.swift */; };
+		26CBF9AE220C632469BDA4E2 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = B3031A927205DEA5CCACF672 /* PrivacyInfo.xcprivacy */; };
+		31B9EC19851E31EC075382DF /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 82E3AFE25B59BCC70D3800DC /* Models.swift */; };
+		346E9FD7DD09589172DDC0CC /* Design.swift in Sources */ = {isa = PBXBuildFile; fileRef = 83661524A1A5A5BF9F08BD90 /* Design.swift */; };
+		36E810560CDBBBBDFBD999C3 /* Reminders.swift in Sources */ = {isa = PBXBuildFile; fileRef = 020D1D34EDFB38D9F465E9F0 /* Reminders.swift */; };
+		36F0804D16D39790D9F903C0 /* CaffeineEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = FCC6532ADD06A3A4465B5074 /* CaffeineEngine.swift */; };
+		422299670288507C80AF7636 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A85A01467D6FD79CB3E0D2AA /* SettingsView.swift */; };
+		42D82B28CE8430FF426FA543 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0C67F2B0BD64F774E0D9DDD /* RootView.swift */; };
+		469FCBC966AB4BA6E7B57B97 /* Store.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5B24C0880665B55C5AC54D92 /* Store.swift */; };
+		6BA1E356AF813AE2952A61D0 /* ColorHex.swift in Sources */ = {isa = PBXBuildFile; fileRef = 63567FAFE56F9650F493FA33 /* ColorHex.swift */; };
+		7B01A70E13D312A9178BFF3F /* PaywallView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5959EF4615EAE17DE0581C73 /* PaywallView.swift */; };
+		AE524F32155B1BE8604FFB94 /* JittersTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = E8A72008467419D028A99411 /* JittersTests.swift */; };
+		B21E031094D7A3F41A6863C5 /* Jitters.storekit in Resources */ = {isa = PBXBuildFile; fileRef = 77DE9EBAD4057BA5FB9F1A6A /* Jitters.storekit */; };
+		B8B6673DFD309C0D569861C2 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5066E7B014EE44D94F7AB626 /* HomeView.swift */; };
+		BAF86B59310C7BE7D2600F0E /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 54DCB962043FD2C82F6FF666 /* Assets.xcassets */; };
+		BC8695379055C3D1A8A9A788 /* StatsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D7954D00B3F92F28ADEBB798 /* StatsView.swift */; };
+		CFFE22A74629EE75C974808D /* JittersUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = BD4120A22DAF6BE6FAB646E8 /* JittersUITests.swift */; };
+		ED5AEE93E9567024D5B6E212 /* AppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF592A4215C4477B1870BD18 /* AppModel.swift */; };
+		FA0B7C89FE93597DEC3B0DD1 /* Components.swift in Sources */ = {isa = PBXBuildFile; fileRef = FB44AE92C4B0B61514B81E60 /* Components.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		B15101000342F4E88FA14EDF /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 4A15F8E59AB022A37D18B7A8 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A7177775A67E1CB0A48FAA4C;
+			remoteInfo = Jitters;
+		};
+		EB116D696CB7F1CEC43E6300 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 4A15F8E59AB022A37D18B7A8 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A7177775A67E1CB0A48FAA4C;
+			remoteInfo = Jitters;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		020D1D34EDFB38D9F465E9F0 /* Reminders.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Reminders.swift; sourceTree = "<group>"; };
+		5066E7B014EE44D94F7AB626 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		54DCB962043FD2C82F6FF666 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		5959EF4615EAE17DE0581C73 /* PaywallView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaywallView.swift; sourceTree = "<group>"; };
+		5B24C0880665B55C5AC54D92 /* Store.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Store.swift; sourceTree = "<group>"; };
+		63567FAFE56F9650F493FA33 /* ColorHex.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ColorHex.swift; sourceTree = "<group>"; };
+		68A35FDCC3C0CF1AD4CF6DF4 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		77DE9EBAD4057BA5FB9F1A6A /* Jitters.storekit */ = {isa = PBXFileReference; path = Jitters.storekit; sourceTree = "<group>"; };
+		82E3AFE25B59BCC70D3800DC /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		83661524A1A5A5BF9F08BD90 /* Design.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Design.swift; sourceTree = "<group>"; };
+		9CBBDE7314745A88F736D710 /* JittersApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JittersApp.swift; sourceTree = "<group>"; };
+		A85A01467D6FD79CB3E0D2AA /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		B3031A927205DEA5CCACF672 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		BD4120A22DAF6BE6FAB646E8 /* JittersUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JittersUITests.swift; sourceTree = "<group>"; };
+		BF592A4215C4477B1870BD18 /* AppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModel.swift; sourceTree = "<group>"; };
+		C0F5E116121410BF21D6291D /* JittersLogicTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JittersLogicTests.swift; sourceTree = "<group>"; };
+		D7954D00B3F92F28ADEBB798 /* StatsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatsView.swift; sourceTree = "<group>"; };
+		E848DEF8D8A3D9947840BE34 /* JittersTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = JittersTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		E8A72008467419D028A99411 /* JittersTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JittersTests.swift; sourceTree = "<group>"; };
+		EB10067EEE5F39E612A95EDB /* Jitters.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Jitters.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		ECAE554CB2CCD138E54B3571 /* JittersUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = JittersUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		F0C67F2B0BD64F774E0D9DDD /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		FB44AE92C4B0B61514B81E60 /* Components.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Components.swift; sourceTree = "<group>"; };
+		FCC6532ADD06A3A4465B5074 /* CaffeineEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CaffeineEngine.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		3FFA7ABF03D8BB6C48487FD8 /* Jitters */ = {
+			isa = PBXGroup;
+			children = (
+				BF592A4215C4477B1870BD18 /* AppModel.swift */,
+				54DCB962043FD2C82F6FF666 /* Assets.xcassets */,
+				FCC6532ADD06A3A4465B5074 /* CaffeineEngine.swift */,
+				FB44AE92C4B0B61514B81E60 /* Components.swift */,
+				83661524A1A5A5BF9F08BD90 /* Design.swift */,
+				5066E7B014EE44D94F7AB626 /* HomeView.swift */,
+				68A35FDCC3C0CF1AD4CF6DF4 /* Info.plist */,
+				9CBBDE7314745A88F736D710 /* JittersApp.swift */,
+				82E3AFE25B59BCC70D3800DC /* Models.swift */,
+				5959EF4615EAE17DE0581C73 /* PaywallView.swift */,
+				B3031A927205DEA5CCACF672 /* PrivacyInfo.xcprivacy */,
+				020D1D34EDFB38D9F465E9F0 /* Reminders.swift */,
+				F0C67F2B0BD64F774E0D9DDD /* RootView.swift */,
+				A85A01467D6FD79CB3E0D2AA /* SettingsView.swift */,
+				D7954D00B3F92F28ADEBB798 /* StatsView.swift */,
+				5B24C0880665B55C5AC54D92 /* Store.swift */,
+			);
+			path = Jitters;
+			sourceTree = "<group>";
+		};
+		4A42AB61D4C7DDE33E3DFE8B = {
+			isa = PBXGroup;
+			children = (
+				3FFA7ABF03D8BB6C48487FD8 /* Jitters */,
+				BF7E2BD169CD1243F15C463B /* JittersTests */,
+				954EBFBDBBFDC7AE28E19CA0 /* JittersUITests */,
+				D6B351AE7518CED83200BE3C /* Shared */,
+				77DE9EBAD4057BA5FB9F1A6A /* Jitters.storekit */,
+				C0C032CE5F32EE95BE7C3915 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		954EBFBDBBFDC7AE28E19CA0 /* JittersUITests */ = {
+			isa = PBXGroup;
+			children = (
+				BD4120A22DAF6BE6FAB646E8 /* JittersUITests.swift */,
+			);
+			path = JittersUITests;
+			sourceTree = "<group>";
+		};
+		BF7E2BD169CD1243F15C463B /* JittersTests */ = {
+			isa = PBXGroup;
+			children = (
+				C0F5E116121410BF21D6291D /* JittersLogicTests.swift */,
+				E8A72008467419D028A99411 /* JittersTests.swift */,
+			);
+			path = JittersTests;
+			sourceTree = "<group>";
+		};
+		C0C032CE5F32EE95BE7C3915 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				EB10067EEE5F39E612A95EDB /* Jitters.app */,
+				E848DEF8D8A3D9947840BE34 /* JittersTests.xctest */,
+				ECAE554CB2CCD138E54B3571 /* JittersUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		D6B351AE7518CED83200BE3C /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				63567FAFE56F9650F493FA33 /* ColorHex.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		1B220EABA0A5637887EBE1AD /* JittersTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 646B521ED30A6F6921375E9F /* Build configuration list for PBXNativeTarget "JittersTests" */;
+			buildPhases = (
+				7316C783A3244DEA39E2E5B8 /* Sources */,
+				E4EFD50D89CE4D7E0B517BA4 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				6E64D6CF6E595DC7F12C6946 /* PBXTargetDependency */,
+			);
+			name = JittersTests;
+			packageProductDependencies = (
+			);
+			productName = JittersTests;
+			productReference = E848DEF8D8A3D9947840BE34 /* JittersTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		A7177775A67E1CB0A48FAA4C /* Jitters */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E721D334C4CEB083B3769CCA /* Build configuration list for PBXNativeTarget "Jitters" */;
+			buildPhases = (
+				58D14F3C8A6189706B52E3FA /* Sources */,
+				4E7A70121E2E24CC825A7541 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Jitters;
+			packageProductDependencies = (
+			);
+			productName = Jitters;
+			productReference = EB10067EEE5F39E612A95EDB /* Jitters.app */;
+			productType = "com.apple.product-type.application";
+		};
+		B1147454B8660BD23052AD33 /* JittersUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 36B1516D4EFC65F89C712C01 /* Build configuration list for PBXNativeTarget "JittersUITests" */;
+			buildPhases = (
+				F5BE18BB2FE5F53F333A994D /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				34BB269065B49E9225C964D1 /* PBXTargetDependency */,
+			);
+			name = JittersUITests;
+			packageProductDependencies = (
+			);
+			productName = JittersUITests;
+			productReference = ECAE554CB2CCD138E54B3571 /* JittersUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		4A15F8E59AB022A37D18B7A8 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					1B220EABA0A5637887EBE1AD = {
+						DevelopmentTeam = W7Q885Q59C;
+						ProvisioningStyle = Automatic;
+					};
+					A7177775A67E1CB0A48FAA4C = {
+						DevelopmentTeam = W7Q885Q59C;
+						ProvisioningStyle = Automatic;
+					};
+					B1147454B8660BD23052AD33 = {
+						DevelopmentTeam = W7Q885Q59C;
+						ProvisioningStyle = Automatic;
+						TestTargetID = A7177775A67E1CB0A48FAA4C;
+					};
+				};
+			};
+			buildConfigurationList = 196D6AE4A3DCD7FAD81D28D2 /* Build configuration list for PBXProject "Jitters" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 4A42AB61D4C7DDE33E3DFE8B;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = C0C032CE5F32EE95BE7C3915 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A7177775A67E1CB0A48FAA4C /* Jitters */,
+				1B220EABA0A5637887EBE1AD /* JittersTests */,
+				B1147454B8660BD23052AD33 /* JittersUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		4E7A70121E2E24CC825A7541 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BAF86B59310C7BE7D2600F0E /* Assets.xcassets in Resources */,
+				26CBF9AE220C632469BDA4E2 /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E4EFD50D89CE4D7E0B517BA4 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B21E031094D7A3F41A6863C5 /* Jitters.storekit in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		58D14F3C8A6189706B52E3FA /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				ED5AEE93E9567024D5B6E212 /* AppModel.swift in Sources */,
+				36F0804D16D39790D9F903C0 /* CaffeineEngine.swift in Sources */,
+				6BA1E356AF813AE2952A61D0 /* ColorHex.swift in Sources */,
+				FA0B7C89FE93597DEC3B0DD1 /* Components.swift in Sources */,
+				346E9FD7DD09589172DDC0CC /* Design.swift in Sources */,
+				B8B6673DFD309C0D569861C2 /* HomeView.swift in Sources */,
+				0679B2CCE5EF5B971EBDC1C3 /* JittersApp.swift in Sources */,
+				31B9EC19851E31EC075382DF /* Models.swift in Sources */,
+				7B01A70E13D312A9178BFF3F /* PaywallView.swift in Sources */,
+				36E810560CDBBBBDFBD999C3 /* Reminders.swift in Sources */,
+				42D82B28CE8430FF426FA543 /* RootView.swift in Sources */,
+				422299670288507C80AF7636 /* SettingsView.swift in Sources */,
+				BC8695379055C3D1A8A9A788 /* StatsView.swift in Sources */,
+				469FCBC966AB4BA6E7B57B97 /* Store.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7316C783A3244DEA39E2E5B8 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				040BFB49A270E93ADB11206B /* JittersLogicTests.swift in Sources */,
+				AE524F32155B1BE8604FFB94 /* JittersTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F5BE18BB2FE5F53F333A994D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CFFE22A74629EE75C974808D /* JittersUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		34BB269065B49E9225C964D1 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A7177775A67E1CB0A48FAA4C /* Jitters */;
+			targetProxy = EB116D696CB7F1CEC43E6300 /* PBXContainerItemProxy */;
+		};
+		6E64D6CF6E595DC7F12C6946 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A7177775A67E1CB0A48FAA4C /* Jitters */;
+			targetProxy = B15101000342F4E88FA14EDF /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		156B480CFC91C192A43ED12A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.shimondeitel.jitters.uitests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_TARGET_NAME = Jitters;
+			};
+			name = Debug;
+		};
+		1DF847A171E7683E5382AA1B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Jitters/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.shimondeitel.jitters;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		356B2BF160D179FC201333B5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.shimondeitel.jitters.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Jitters.app/Jitters";
+			};
+			name = Release;
+		};
+		811F722316CAAE1288652372 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.shimondeitel.jitters.uitests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_TARGET_NAME = Jitters;
+			};
+			name = Release;
+		};
+		89C38CBCF5D94DB710A58F3E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = W7Q885Q59C;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		C4DE432A332EFF72EC62AB99 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Jitters/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.shimondeitel.jitters;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		D61EA9B9D3AF77FD5D60ACDB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = W7Q885Q59C;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		F205C00C67D64DD04AE67540 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.shimondeitel.jitters.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Jitters.app/Jitters";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		196D6AE4A3DCD7FAD81D28D2 /* Build configuration list for PBXProject "Jitters" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				89C38CBCF5D94DB710A58F3E /* Debug */,
+				D61EA9B9D3AF77FD5D60ACDB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		36B1516D4EFC65F89C712C01 /* Build configuration list for PBXNativeTarget "JittersUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				156B480CFC91C192A43ED12A /* Debug */,
+				811F722316CAAE1288652372 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		646B521ED30A6F6921375E9F /* Build configuration list for PBXNativeTarget "JittersTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F205C00C67D64DD04AE67540 /* Debug */,
+				356B2BF160D179FC201333B5 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		E721D334C4CEB083B3769CCA /* Build configuration list for PBXNativeTarget "Jitters" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C4DE432A332EFF72EC62AB99 /* Debug */,
+				1DF847A171E7683E5382AA1B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 4A15F8E59AB022A37D18B7A8 /* Project object */;
+}

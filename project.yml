@@ -1,0 +1,78 @@
+name: Jitters
+options:
+  bundleIdPrefix: com.shimondeitel
+  deploymentTarget:
+    iOS: "17.0"
+  createIntermediateGroups: true
+  groupSortPosition: top
+settings:
+  base:
+    MARKETING_VERSION: "1.0.1"
+    CURRENT_PROJECT_VERSION: "8"
+    SWIFT_VERSION: "5.0"
+    DEVELOPMENT_TEAM: "W7Q885Q59C"
+    CODE_SIGN_STYLE: Manual
+    CODE_SIGN_IDENTITY: "Apple Distribution"
+    PROVISIONING_PROFILE_SPECIFIER: "jitters appstore"
+    IPHONEOS_DEPLOYMENT_TARGET: "17.0"
+    TARGETED_DEVICE_FAMILY: "1"
+    ENABLE_USER_SCRIPT_SANDBOXING: "YES"
+targets:
+  Jitters:
+    type: application
+    platform: iOS
+    sources:
+      - path: Jitters
+      - path: Shared
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.shimondeitel.jitters
+        TARGETED_DEVICE_FAMILY: "1"
+        INFOPLIST_FILE: Jitters/Info.plist
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+        ENABLE_PREVIEWS: "YES"
+        GENERATE_INFOPLIST_FILE: "NO"
+  JittersTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - path: JittersTests
+      - path: Jitters.storekit
+    dependencies:
+      - target: Jitters
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.shimondeitel.jitters.tests
+        GENERATE_INFOPLIST_FILE: "YES"
+        TARGETED_DEVICE_FAMILY: "1"
+  JittersUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources:
+      - path: JittersUITests
+    dependencies:
+      - target: Jitters
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.shimondeitel.jitters.uitests
+        GENERATE_INFOPLIST_FILE: "YES"
+        TARGETED_DEVICE_FAMILY: "1"
+schemes:
+  Jitters:
+    build:
+      targets:
+        Jitters: all
+        JittersTests: [test]
+        JittersUITests: [test]
+    run:
+      config: Debug
+      storeKitConfiguration: Jitters.storekit
+    test:
+      config: Debug
+      storeKitConfiguration: Jitters.storekit
+      targets:
+        - JittersTests
+        - JittersUITests
+    archive:
+      config: Release

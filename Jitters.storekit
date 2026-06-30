@@ -1,0 +1,40 @@
+{
+  "appPolicies" : {
+    "eula" : "",
+    "policies" : [
+      {
+        "locale" : "en_US",
+        "policyText" : "",
+        "policyURL" : ""
+      }
+    ]
+  },
+  "identifier" : "JITTERS_STOREKIT_CONFIG",
+  "nonRenewingSubscriptions" : [],
+  "products" : [
+    {
+      "displayPrice" : "0.99",
+      "familyShareable" : true,
+      "internalID" : "jitters_pro_unlock_id",
+      "localizations" : [
+        {
+          "description" : "Personalize your caffeine sensitivity, log per-drink caffeine amounts (espresso, tea, soda, energy drinks and more), and get an afternoon cutoff reminder. One-time purchase.",
+          "displayName" : "Jitters Pro",
+          "locale" : "en_US"
+        }
+      ],
+      "productID" : "jitters_pro_unlock",
+      "referenceName" : "Jitters Pro Unlock",
+      "type" : "NonConsumable"
+    }
+  ],
+  "settings" : {
+    "_failTransactionsEnabled" : false,
+    "_storeKitErrors" : []
+  },
+  "subscriptionGroups" : [],
+  "version" : {
+    "major" : 3,
+    "minor" : 0
+  }
+}
